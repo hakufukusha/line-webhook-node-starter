@@ -1,0 +1,22 @@
+{
+  "name": "line-webhook-node-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-minded LINE Messaging API webhook starter for Node.js and TypeScript.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "check": "npm run typecheck && npm test && node scripts/repo-check.mjs",
+    "start": "node dist/src/server.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^6.0.0"
+  },
+  "license": "MIT"
+}

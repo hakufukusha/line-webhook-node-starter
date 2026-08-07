@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="liff-id" content="YOUR_LIFF_ID">
+  <title>LIFF Profile Example</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; }
+    img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; }
+    code { background: #f3f3f3; padding: .15rem .35rem; }
+  </style>
+</head>
+<body>
+  <h1>LIFF Profile Example</h1>
+  <p id="status">Initializing LIFF…</p>
+  <section id="profile" hidden>
+    <img id="picture" alt="Profile image" hidden>
+    <p>Display name: <strong id="display-name"></strong></p>
+  </section>
+  <p>This example displays profile data only in the browser. It does not send the profile object to a server.</p>
+
+  <script charset="utf-8" src="https://static.line-scdn.net/liff/edge/versions/2.29.1/sdk.js"></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
