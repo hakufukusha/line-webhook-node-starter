@@ -141,11 +141,13 @@ The test suite covers:
 
 ## LIFF example
 
-[`examples/liff/`](examples/liff/) contains a minimal browser-side LIFF example pinned to LIFF SDK **v2.29.1**. It initializes LIFF and displays profile data only in the browser.
+[`examples/liff/`](examples/liff/) contains a minimal browser-side LIFF example pinned to LIFF SDK **v2.32.0**. It initializes LIFF and displays profile data only in the browser.
 
 It intentionally does **not** send the object returned by `liff.getProfile()` to the server. LINE's documentation advises sending an ID token or access token to the server and validating it with LINE when server-side user identity is required.
 
 See [`docs/LIFF_SECURITY.md`](docs/LIFF_SECURITY.md).
+
+Related technical article (Japanese): [LIFF SDK旧バージョンの利用制限が開始｜403エラーの原因と2.32.0への更新検証](https://hakufukusha.com/liff-sdk-update-2026/).
 
 ## Repository structure
 

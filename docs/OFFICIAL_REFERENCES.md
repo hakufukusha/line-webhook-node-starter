@@ -26,4 +26,4 @@ Important implementation points captured from the official documentation:
 - Detect duplicates with `webhookEventId`.
 - Redelivery may change arrival order; inspect `timestamp` if order matters.
 - The official Node.js Messaging API SDK requires Node.js 22 or later at the time of review.
-- LIFF v2.29.1 is the latest release listed at the time of review.
+- LIFF v2.32.0 is the current release verified on 2026-11-26. Earlier review notes date from 2026-08-07.
